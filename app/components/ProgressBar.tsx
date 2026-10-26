@@ -29,14 +29,14 @@ export default function ProgressBar() {
 }
 
 return (
-    <section className="flex flex-col items-center justify-center gap-4 p-4">
-        <h1 className="text-2xl font-bold">Progress Bar</h1>
+    <section className="flex w-full max-w-md flex-col items-center gap-4">
+        <h1 className="text-5xl">Progress Bar</h1>
 
         <div role="progressbar"
         aria-valuenow={porcentaje}
         aria-valuemin={0}
         aria-valuemax={100}
-        className="w-full max-w-md h-6 bg-gray-300 rounded-full overflow-hidden">
+        className="h-8 w-full rounded-full bg-gray-300">
         <div 
             className="flex h-8 min-w-10 items-center justify-center rounded-full bg-red-400 text-white transition-all duration-500"
             style={{ width: `${porcentaje}%` }}
@@ -45,8 +45,8 @@ return (
         </div>
         </div>
 
-        <div className="flex flex-col items-center gap-2">
-        <label htmlFor="inputPorcentaje" className="text-lg font-medium">Input Percentage: </label>
+        <div className="flex items-center gap-3">
+        <label htmlFor="inputPorcentaje" className="text-lg font-medium">Input Percentage:</label>
         <input
             id="inputPorcentaje"
             type="text"
@@ -56,7 +56,7 @@ return (
             onChange={handleChange}
             aria-invalid={error !== ""}
             aria-describedby={"error-porcentaje"}
-            className="w-32 px-2 py-1 border rounded-md text-center"
+            className="h-10 w-24 rounded-full border-2 border-black px-3 text-center"
         />
         {error && <span id="error-porcentaje" className="text-red-500">{error}</span>}
         </div>
