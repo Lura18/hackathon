@@ -28,7 +28,7 @@ export default function Navbar() {
               placeholder="Search"
               className="rounded-md bg-white border px-4 py-2 text-black"
           />
-          <button className="rounded-md bg-transparent px-4 py-2 text-blue-500 border border-blue-500 hover:bg-blue-500 hover:text-white transition-colors duration-300 cursor-pointer">
+          <button className="rounded-md bg-transparent px-4 py-2 text-cyan-500 border border-cyan-500 hover:bg-cyan-500 hover:text-white transition-colors duration-300 cursor-pointer">
               Search
           </button>
         </div>
